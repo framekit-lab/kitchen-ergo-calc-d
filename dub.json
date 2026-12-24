@@ -1,0 +1,17 @@
+{
+  "name": "kitchen-ergo-calc",
+  "description": "Zero-dependency D library for residential kitchen ergonomics and planning checks in imperial units (inches/feet): work triangle, island aisle clearance, countertop overhang limits, backsplash tile waste estimation, and base cabinet linear run validation.",
+  "homepage": "https://kitchenlayout.net/ai-kitchen-design",
+  "authors": [
+    "FrameKit Lab"
+  ],
+  "copyright": "Copyright © 2026, FrameKit Lab",
+  "license": "MIT",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
